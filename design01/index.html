@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta property="og:title" content="">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/ogimage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="">
+<meta name="twitter:card" content="summary_large_image">
+<title>DesignTemplate</title>
+<link rel="stylesheet" href="css/swiper.min.css">
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/drawer.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="design_img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body id="pagetop">
+<header>
+<div class="inner js-show">
+  <h1><img src="img/head_logo.png" alt="株式会社 〇〇〇〇"></h1>
+</div>
+
+<div class="mainvs_area js-show">
+<div class="mainvis_img">
+  <picture>
+    <source srcset="img/mainvis01_sp.png" media="(max-width: 500px)">
+    <img src="img/mainvis01.png" alt="">
+  </picture>
+  </div>
+<p class="mainvis_copy">日本のものづくりを支える、<br><span>確かな技術力と</span><span>精密加工への情熱。</span></p>
+</div>
+
+</header>
+<main>
+
+<div class="inner">
+<section class="sec01 sec_about js-show">
+<div class="txt_area">
+  <h2>
+  <span class="en">ABOUT</span>
+  <span class="ja">私たちについて</span>
+</h2>
+<p class="txt">
+私たちは、創業以来お客様の『こうしたい』という声に耳を傾け、<br>
+精密部品加工のプロフェッショナルとして技術を磨いてまいりました。<br>
+ミクロン単位の精度が求められる世界で、熟練の職人技と最新の設備を融合させ、<br>
+常にお客様の期待を超える製品を提供します。<br>
+どんなに複雑な形状でも、どんなに難しい素材でも、<br>
+これまでの経験と知恵を結集し、必ず最適な加工方法を見つけ出します。
+</p>
+<p class="txt_em"><span>『できない』とは言わない。</span><span>それが私たちのモットーです。</span></p>
+</div>
+<div class="img_area">
+  <img src="img/about_img.png" alt="">
+</div>
+</section>
+<section class="sec02 sec_tech js-show">
+<h2>
+  <span class="en">TECHNOLOGIES</span>
+  <span class="ja">匠の技術、主要技術の紹介</span>
+</h2>
+<ul>
+  <li>
+    <img src="img/tech_img01.png" alt="">
+    <div class="txt_area">
+      <h3>超精密マシニング加工</h3>
+      <p>長年の経験と最新設備が融合した、匠の技が光る複雑形状部品加工。</p>
+    </div>
+  </li>
+  <li>
+    <img src="img/tech_img02.png" alt="">
+    <div class="txt_area">
+      <h3>難削材加工</h3>
+      <p>チタン、インコネルなど、加工困難な素材にも独自のノウハウで挑戦。</p>
+    </div>
+  </li>
+  <li>
+    <img src="img/tech_img03.png" alt="">
+    <div class="txt_area">
+      <h3>微細穴加工</h3>
+      <p>医療機器や半導体分野で求められる、極小径の加工も高精度で実現。</p>
+    </div>
+  </li>
+  <li>
+    <img src="img/tech_img04.png" alt="">
+    <div class="txt_area">
+      <h3>研磨・表面処理</h3>
+      <p>高品位を追求し、お客様のニーズに応じた最適な表面処理をご提案。</p>
+    </div>
+  </li>
+</ul>
+</section>
+
+</div>
+<section class="sec03 sec_news">
+<div class="section_in">
+<div class="news_area js-show">
+<h2>
+<span class="en">NEWS</span>
+<span class="ja">お知らせ</span>
+</h2>
+<ul class="news_list">
+<li>
+<p class="date">2026.06.24</p>
+<button
+  type="button"
+  class="news_link"
+  data-date="2026.06.24"
+  data-title="夏季休業のお知らせ"
+  data-target="news01"
+  >
+<span>夏季休業のお知らせ</span>
+</button>
+
+<template id="news01">
+<p>
+平素は格別のご愛顧を賜り、
+誠にありがとうございます。
+</p>
+
+<p>
+誠に勝手ながら、弊社では下記の期間を
+夏季休業とさせていただきます。
+</p>
+
+<p>
+<strong>休業期間：2026年8月13日（木）～8月16日（日）</strong>
+</p>
+
+<p>
+休業期間中にいただいたお問い合わせにつきましては、
+営業再開後に順次対応いたします。
+</p>
+</template>
+</li>
+<li>
+<p class="date">2026.06.18</p>
+<button
+  type="button"
+  class="news_link"
+  data-date="2026.06.18"
+  data-title="新型5軸マシニングセンタ導入、稼働開始"
+  data-target="news02"
+  >
+<span>新型5軸マシニングセンタ導入、稼働開始</span>
+</button>
+
+<template id="news02">
+<p>
+  このたび、加工技術のさらなる向上と生産体制の強化を目的として、新型5軸マシニングセンタを導入し、稼働を開始いたしました。
+</p>
+<p>
+  複雑な形状の加工や高精度な加工への対応力を高め、お客様の多様なニーズにお応えしてまいります。
+</p>
+</template>
+
+</li>
+<li>
+  <p class="date">2026.06.03</p>
+<button
+  type="button"
+  class="news_link"
+  data-date="2026.06.03"
+  data-title="ISO9001認証取得に向けた取り組みを開始"
+  data-target="news03"
+  >
+<span>ISO9001認証取得に向けた取り組みを開始</span>
+</button>
+
+<template id="news03">
+<p>
+  当社では、製品・サービスの品質向上と顧客満足度のさらなる向上を目指し、品質マネジメントシステムの国際規格であるISO9001の認証取得に向けた取り組みを開始いたしました。
+</p>
+<p>
+  今後も品質管理体制の強化と継続的な改善に努め、より一層信頼される企業を目指してまいります。
+</p>
+</template>
+</li>
+</ul>
+<!-- モーダルエリア -->
+<dialog id="news_modal" class="news_modal">
+  <div class="modal_inner">
+  <button type="button" class="modal_close" autofocus></button>
+    <p class="modal_date"></p>
+    <h2 class="modal_title"></h2>
+    <div class="modal_content"></div>
+  </div>
+</dialog>
+<!-- モーダルエリア -->
+
+</div>
+</div>
+</section>
+
+
+
+<section class="sec04 sec_overview js-show">
+<div class="section_in">
+<div class="flex-area">
+<h2>
+<span class="en">COMPANY</span>
+<span class="ja">会社概要</span>
+</h2>
+<dl>
+<div class="dl-item">
+  <dt class="title">会社名</dt>
+  <dd class="detail">株式会社 〇〇〇〇</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">所在地</dt>
+  <dd class="detail">〒000-0000 奈良県〇〇市〇〇町1-2-3</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">代表者</dt>
+  <dd class="detail">代表取締役社長 〇〇〇〇</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">設立</dt>
+  <dd class="detail">1980年7月1日</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">資本金</dt>
+  <dd class="detail">6,000万円</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">主要取引銀行</dt>
+  <dd class="detail">〇〇銀行〇〇支店</dd>
+</div>
+<div class="dl-item">
+  <dt class="title">事業内容</dt>
+  <dd class="detail">
+    <ul class="sub-list">
+      <li>精密機械部品の切削加工</li>
+      <li>難削材加工</li>
+      <li>微細穴加工</li>
+      <li>治工具製作</li>
+      <li>その他、金属加工全般</li>
+    </ul>
+  </dd>
+</div>
+<div class="dl-item">
+  <dt class="title">主要設備</dt>
+  <dd class="detail">5軸マシニングセンタ、複合加工機、CNC旋盤、三次元測定器 ほか</dd>
+</div>
+</dl>
+</div>
+</div>
+</section>
+<section class="sec05 sec_contact js-show">
+<div class="section_in">
+<h2>
+<span class="en">CONTACT</span>
+<span class="ja">お問い合わせ</span>
+</h2>
+<ul>
+  <li class="contact_mail"><a href="#">
+    <p class="link_title">メールでお問い合わせ</p>
+    <p class="small_txt">メールクライアントが立ち上がります。</p>
+  </a></li>
+  <li class="contact_tel">
+    <div class="contact_tel_in">
+      <p class="tel"><span>電話</span><span class="num">0000-00-0000</span></p>
+    <p>受付時間：平日 8:30 - 17:30</p>
+    </div>
+  </li>
+</ul>
+</div>
+</section>
+</main>
+<footer>
+
+<div class="foot_in js-show">
+<div class="item03">
+<p class="logo">株式会社〇〇〇〇</p>
+<p class="address">
+  所在地：〒000-0000 奈良県〇〇市〇〇町1-2-3<br>
+  TEL：0000-00-0000
+</p>
+</div>
+
+<div class="cr">
+  <p>©︎ 2026 ○○○○ Co., Ltd.</p>
+</div>
+</div>
+
+</footer>
+<script src="js/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+<script src="js/swiper-bundle.min.js"></script>
+<script src="js/slick.min.js"></script>
+<script src="js/drawer.js"></script>
+<script src="js/iscroll.js"></script>
+<script src="js/onload.js"></script>
+</body>
+</html>
